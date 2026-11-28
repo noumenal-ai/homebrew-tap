@@ -1,27 +1,27 @@
 class Pearl0 < Formula
   desc "Pre-flight causal gate for distributed systems: predict what breaks before you ship"
   homepage "https://noumenal.world/pearl0"
-  version "0.5.2"
+  version "0.5.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://downloads.noumenal.world/pearl0/0.5.2/pearl0-darwin-arm64"
-      sha256 "fa9079161226c775b7c9736ada15ce59d112dabbe310150169a0b50194e7d89b"
+      url "https://downloads.noumenal.world/pearl0/0.5.3/pearl0-darwin-arm64"
+      sha256 "7f7f86117eefdee12c29d3ea1f8f92fb50889070bdf9de097dd594dc81e30e4e"
     end
     on_intel do
-      url "https://downloads.noumenal.world/pearl0/0.5.2/pearl0-darwin-amd64"
-      sha256 "8bb95dd49c4aa308dfac561ccf1417a7d807786aa63d695fa59410d2d6eba290"
+      url "https://downloads.noumenal.world/pearl0/0.5.3/pearl0-darwin-amd64"
+      sha256 "04742721ea742ad96bfe530e3bc5b1d21eeeb629765a9c91ba267c4e3c2397e5"
     end
   end
   on_linux do
     on_arm do
-      url "https://downloads.noumenal.world/pearl0/0.5.2/pearl0-linux-arm64"
-      sha256 "4bdaccb1294ef56c4010779c75228a9ae4814061565ed4470fd293f4a9dd0c8b"
+      url "https://downloads.noumenal.world/pearl0/0.5.3/pearl0-linux-arm64"
+      sha256 "d52b966546c71fc052e15c99bf10cc86aa9579c553544d9af2f6cf75c1c1a061"
     end
     on_intel do
-      url "https://downloads.noumenal.world/pearl0/0.5.2/pearl0-linux-amd64"
-      sha256 "1cb78e9217c3773f532f38aaa0c128d93969f7195b7423112bec89382e42d958"
+      url "https://downloads.noumenal.world/pearl0/0.5.3/pearl0-linux-amd64"
+      sha256 "f607c53499a89088125bab177492a70773b9cae5efc78483d2291cdb7ff78b7e"
     end
   end
 
